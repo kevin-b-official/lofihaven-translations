@@ -1,0 +1,118 @@
+{
+    "common": {
+        "welcome": "Welcome back",
+        "loading": "Loading...",
+        "error": "Something went wrong",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete"
+    },
+    "auth": {
+        "signin": "Sign In",
+        "signup": "Sign Up",
+        "signout": "Sign Out"
+    },
+    "lofi_os": {
+        "start_menu": "Start Menu",
+        "pinned": "Pinned",
+        "recommended": "Recommended",
+        "all_apps": "All Apps",
+        "shut_down": "Shut Down",
+        "settings": "Settings",
+        "personalization": "Personalization",
+        "account": "Account",
+        "system": "System",
+        "wallpaper": "Wallpaper",
+        "select_wallpaper": "Select Wallpaper",
+        "time_sync": "Time Sync",
+        "time": "Time & Language",
+        "time_language": "Time & Language",
+        "language": "Language",
+        "select_language": "Select Language",
+        "english": "English",
+        "german": "German",
+        "japanese": "Japanese",
+        "start": "Start",
+        "show_recommended": "Show recommended items"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "greeting_morning": "Good morning",
+        "greeting_afternoon": "Good afternoon",
+        "greeting_evening": "Good evening"
+    },
+    "onboarding": {
+        "skip": "Skip Tour",
+        "back": "Back",
+        "next": "Next",
+        "get_started": "Get Started!",
+        "step_counter": "Step {current} of {total}",
+        "steps": {
+            "welcome": {
+                "title": "Welcome to LofiHaven! ✨",
+                "content": "Your cozy digital hideaway for focus, relaxation, and productivity. Let's take a quick tour of all the amazing features!"
+            },
+            "taskbar": {
+                "title": "The Taskbar 🖥️",
+                "content": "This is your command center. Click the Start button to access all your apps, or use Ctrl+K to open the Command Palette for quick actions."
+            },
+            "music": {
+                "title": "Lofi Music Player 🎵",
+                "content": "Play relaxing lofi beats while you work. Switch between Lofi Girl, Synthwave Radio, or add your own custom YouTube streams!"
+            },
+            "pomodoro": {
+                "title": "Pomodoro Timer 🍅",
+                "content": "Use the Pomodoro technique to stay focused. Work for 25 minutes, take a 5-minute break. Complete sessions to earn XP and level up!"
+            },
+            "ambient": {
+                "title": "Ambient Sounds 🌧️",
+                "content": "Mix ambient sounds like rain, fireplace, coffee shop, and more. Create your perfect study atmosphere by layering multiple sounds."
+            },
+            "todo": {
+                "title": "Todo List ✅",
+                "content": "Keep track of your tasks and goals. Check off items as you complete them and watch your productivity soar!"
+            },
+            "desktop": {
+                "title": "Your Desktop 🏠",
+                "content": "Drag and rearrange widgets to customize your workspace. Right-click for more options. Make it yours!"
+            },
+            "notifications": {
+                "title": "Notifications 🔔",
+                "content": "Stay updated with friend requests, achievements, lobby invites, and more. Click the bell to see what's new!"
+            },
+            "friends": {
+                "title": "Friends & Social 👥",
+                "content": "Add friends, see who's online, and join their lobbies for co-working sessions. Study together, even when apart!"
+            },
+            "xp": {
+                "title": "XP & Achievements 🏆",
+                "content": "Earn XP by completing focus sessions, logging in daily, and engaging with the community. Level up and unlock special badges!"
+            },
+            "customize": {
+                "title": "Customize Everything 🎨",
+                "content": "Visit Settings to change themes, colors, and more. From Midnight Purple to Cozy Warm - find your vibe!"
+            },
+            "guestbook": {
+                "title": "Community Guestbook 📝",
+                "content": "Leave a message for the community, or read what others have shared. It's a great way to connect with fellow lofi lovers!"
+            }
+        }
+    },
+    "pomodoro": {
+        "focus": "Focus",
+        "short_break": "Short Break",
+        "long_break": "Long Break",
+        "start": "Start",
+        "pause": "Pause",
+        "presets": "Quick Presets",
+        "custom": "Custom (minutes)",
+        "sessions": "Sessions: {count}"
+    },
+    "profile": {
+        "title": "Profile Settings",
+        "subtitle": "Manage your public profile information.",
+        "username": "Username",
+        "bio": "Bio",
+        "update": "Update Profile"
+    }
+}

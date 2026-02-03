@@ -1,0 +1,118 @@
+{
+    "common": {
+        "welcome": "Willkommen zurück",
+        "loading": "Laden...",
+        "error": "Etwas ist schief gelaufen",
+        "save": "Speichern",
+        "cancel": "Abbrechen",
+        "delete": "Löschen"
+    },
+    "auth": {
+        "signin": "Anmelden",
+        "signup": "Registrieren",
+        "signout": "Abmelden"
+    },
+    "lofi_os": {
+        "start_menu": "Startmenü",
+        "pinned": "Angeheftet",
+        "recommended": "Empfohlen",
+        "all_apps": "Alle Apps",
+        "shut_down": "Herunterfahren",
+        "settings": "Einstellungen",
+        "personalization": "Personalisierung",
+        "account": "Konto",
+        "system": "System",
+        "wallpaper": "Hintergrundbild",
+        "select_wallpaper": "Hintergrund wählen",
+        "time_sync": "Zeitsynchronisation",
+        "time": "Zeit & Sprache",
+        "time_language": "Zeit & Sprache",
+        "language": "Sprache",
+        "select_language": "Sprache auswählen",
+        "english": "Englisch",
+        "german": "Deutsch",
+        "japanese": "Japanisch",
+        "start": "Start",
+        "show_recommended": "Empfohlene Elemente anzeigen"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "greeting_morning": "Guten Morgen",
+        "greeting_afternoon": "Guten Tag",
+        "greeting_evening": "Guten Abend"
+    },
+    "onboarding": {
+        "skip": "Tour überspringen",
+        "back": "Zurück",
+        "next": "Weiter",
+        "get_started": "Los geht's!",
+        "step_counter": "Schritt {current} von {total}",
+        "steps": {
+            "welcome": {
+                "title": "Willkommen bei LofiHaven! ✨",
+                "content": "Dein gemütlicher digitaler Rückzugsort für Fokus, Entspannung und Produktivität. Lass uns eine kurze Tour machen!"
+            },
+            "taskbar": {
+                "title": "Die Taskleiste 🖥️",
+                "content": "Das ist deine Kommandozentrale. Klicke auf Start für Apps oder nutze Strg+K für die Befehlspalette."
+            },
+            "music": {
+                "title": "Lofi Musik-Player 🎵",
+                "content": "Spiele entspannende Lofi-Beats. Wechsle zwischen Lofi Girl, Synthwave Radio oder füge eigene YouTube-Streams hinzu!"
+            },
+            "pomodoro": {
+                "title": "Pomodoro-Timer 🍅",
+                "content": "Nutze die Pomodoro-Technik. 25 Min arbeiten, 5 Min Pause. Schließe Sitzungen ab, um XP zu verdienen!"
+            },
+            "ambient": {
+                "title": "Umgebungsgeräusche 🌧️",
+                "content": "Mische Geräusche wie Regen, Kaminfeuer oder Café. Erschaffe deine perfekte Lernatmosphäre."
+            },
+            "todo": {
+                "title": "Aufgabenliste ✅",
+                "content": "Verfolge deine Aufgaben und Ziele. Hake sie ab und steigere deine Produktivität!"
+            },
+            "desktop": {
+                "title": "Dein Desktop 🏠",
+                "content": "Verschiebe Widgets, um deinen Arbeitsplatz anzupassen. Rechtsklick für mehr Optionen."
+            },
+            "notifications": {
+                "title": "Benachrichtigungen 🔔",
+                "content": "Bleibe auf dem Laufenden über Freundschaftsanfragen, Erfolge und Lobby-Einladungen."
+            },
+            "friends": {
+                "title": "Freunde & Soziales 👥",
+                "content": "Füge Freunde hinzu, sieh wer online ist und tritt Lobbys bei zum gemeinsamen Lernen."
+            },
+            "xp": {
+                "title": "XP & Erfolge 🏆",
+                "content": "Verdiene XP durch Fokus-Sitzungen und tägliche Logins. Steige im Level auf und schalte Abzeichen frei!"
+            },
+            "customize": {
+                "title": "Alles anpassen 🎨",
+                "content": "Besuche die Einstellungen, um Themen und Farben zu ändern. Von Mitternachtsviolett bis Behaglich Warm."
+            },
+            "guestbook": {
+                "title": "Community Gästebuch 📝",
+                "content": "Hinterlasse eine Nachricht oder lies, was andere geteilt haben."
+            }
+        }
+    },
+    "pomodoro": {
+        "focus": "Fokus",
+        "short_break": "Kurze Pause",
+        "long_break": "Lange Pause",
+        "start": "Start",
+        "pause": "Pause",
+        "presets": "Schnellvorlagen",
+        "custom": "Benutzerdefiniert (Min.)",
+        "sessions": "Sitzungen: {count}"
+    },
+    "profile": {
+        "title": "Profileinstellungen",
+        "subtitle": "Verwalte deine öffentlichen Profilinformationen.",
+        "username": "Benutzername",
+        "bio": "Biografie",
+        "update": "Profil aktualisieren"
+    }
+}

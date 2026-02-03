@@ -1,0 +1,118 @@
+{
+    "common": {
+        "welcome": "お帰りなさい",
+        "loading": "読み込み中...",
+        "error": "エラーが発生しました",
+        "save": "保存",
+        "cancel": "キャンセル",
+        "delete": "削除"
+    },
+    "auth": {
+        "signin": "ログイン",
+        "signup": "サインアップ",
+        "signout": "ログアウト"
+    },
+    "lofi_os": {
+        "start_menu": "スタートメニュー",
+        "pinned": "ピン留め済み",
+        "recommended": "おすすめ",
+        "all_apps": "すべてのアプリ",
+        "shut_down": "シャットダウン",
+        "settings": "設定",
+        "personalization": "個人設定",
+        "account": "アカウント",
+        "system": "システム",
+        "wallpaper": "壁紙",
+        "select_wallpaper": "壁紙を選択",
+        "time_sync": "時間同期",
+        "time": "時刻と言語",
+        "time_language": "時刻と言語",
+        "language": "言語",
+        "select_language": "言語を選択",
+        "english": "英語",
+        "german": "ドイツ語",
+        "japanese": "日本語",
+        "start": "スタート",
+        "show_recommended": "推奨項目を表示"
+    },
+    "dashboard": {
+        "title": "ダッシュボード",
+        "greeting_morning": "おはようございます",
+        "greeting_afternoon": "こんにちは",
+        "greeting_evening": "こんばんは"
+    },
+    "onboarding": {
+        "skip": "ツアーをスキップ",
+        "back": "戻る",
+        "next": "次へ",
+        "get_started": "始める！",
+        "step_counter": "ステップ {current} / {total}",
+        "steps": {
+            "welcome": {
+                "title": "LofiHavenへようこそ！ ✨",
+                "content": "集中、リラックス、生産性のためのデジタルな隠れ家です。素晴らしい機能を簡単にご紹介します！"
+            },
+            "taskbar": {
+                "title": "タスクバー 🖥️",
+                "content": "ここが指令センターです。スタートボタンですべてのアプリにアクセスするか、Ctrl+Kでコマンドパレットを開いて素早く操作できます。"
+            },
+            "music": {
+                "title": "Lofi音楽プレーヤー 🎵",
+                "content": "リラックスできるLofiビートを再生。Lofi GirlやSynthwave Radioを切り替えたり、独自のYouTubeストリームを追加したりできます！"
+            },
+            "pomodoro": {
+                "title": "ポモドーロタイマー 🍅",
+                "content": "ポモドーロテクニックで集中を持続させましょう。25分作業して5分休憩。セッションを完了してXPを獲得し、レベルアップしましょう！"
+            },
+            "ambient": {
+                "title": "環境音 🌧️",
+                "content": "雨、暖炉、カフェなどの音をミックス。複数の音を重ねて、完璧な学習環境を作り出しましょう。"
+            },
+            "todo": {
+                "title": "ToDoリスト ✅",
+                "content": "タスクや目標を管理。完了したらチェックして、生産性を高めましょう！"
+            },
+            "desktop": {
+                "title": "あなたのデスクトップ 🏠",
+                "content": "ウィジェットをドラッグして配置し、ワークスペースをカスタマイズ。右クリックで詳細オプションを表示。"
+            },
+            "notifications": {
+                "title": "通知 🔔",
+                "content": "フレンド申請、実績、ロビー招待などの最新情報を受け取りましょう。"
+            },
+            "friends": {
+                "title": "フレンド & ソーシャル 👥",
+                "content": "フレンドを追加し、オンライン状況を確認し、ロビーに参加して一緒に作業しましょう。離れていても一緒に勉強できます！"
+            },
+            "xp": {
+                "title": "XP & 実績 🏆",
+                "content": "フォーカスセッションの完了や毎日のログインでXPを獲得。レベルアップして特別なバッジを解除しましょう！"
+            },
+            "customize": {
+                "title": "すべてをカスタマイズ 🎨",
+                "content": "設定からテーマや色を変更できます。ミッドナイトパープルからコージーウォームまで、あなた好みのスタイルを見つけましょう！"
+            },
+            "guestbook": {
+                "title": "コミュニティゲストブック 📝",
+                "content": "コミュニティにメッセージを残したり、他の人の投稿を読んだりできます。"
+            }
+        }
+    },
+    "pomodoro": {
+        "focus": "集中",
+        "short_break": "休憩（短）",
+        "long_break": "休憩（長）",
+        "start": "スタート",
+        "pause": "一時停止",
+        "presets": "クイック設定",
+        "custom": "カスタム（分）",
+        "sessions": "セッション: {count}"
+    },
+    "profile": {
+        "title": "プロフィール設定",
+        "subtitle": "公開プロフィール情報を管理します。",
+        "username": "ユーザー名",
+        "bio": "自己紹介",
+        "update": "プロフィールを更新"
+    }
+}
